@@ -1,0 +1,24 @@
+name: Atualizar gráfico de atividades
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  activity-graph:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Gerar o gráfico de atividades
+        uses: alexcerezo/activity-graph@v1
+        with:
+          username: AripMiranda
+          token: ${{ secrets.GITHUB_TOKEN }}
