@@ -43,14 +43,20 @@ Explorando desenvolvimento, automação, inteligência artificial e produtos dig
 ## Atividade no GitHub
 
 <!-- BEGIN ACTIVITY-GRAPH -->
-<!-- O gráfico será inserido aqui automaticamente pelo GitHub Actions. -->
+<p align="center">
+  <img
+    width="100%"
+    src="https://jeskei-readme-activity-graph.vercel.app/graph?username=AripMiranda&theme=radical&hide_border=true&area=true"
+    alt="Gráfico de atividades do GitHub de Ariana"
+  />
+</p>
 <!-- END ACTIVITY-GRAPH -->
 
 ## Projeto em destaque
 
 <a href="https://github.com/AripMiranda/ebook-studio">
   <img
-    src="https://img.shields.io/badge/Ebook_Studio-Criar_e--books_com_Claude-9033F7?style=for-the-badge&logo=anthropic&logoColor=white"
+    src="https://img.shields.io/badge/Ebook_Studio-Criar_e--books_com_Claude-9033F7?style=for-the-badge&logo=bookstack&logoColor=white"
     alt="Projeto Ebook Studio"
   />
 </a>
